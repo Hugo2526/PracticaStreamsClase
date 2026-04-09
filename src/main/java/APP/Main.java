@@ -115,5 +115,6 @@ public class Main {
                 .average()
                 .ifPresent(IO::println);
 
+
     }
 }

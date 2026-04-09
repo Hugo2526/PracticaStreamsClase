@@ -15,4 +15,5 @@ public class Registro {
         this.temperatura = temperatura;
         this.humedad = humedad;
     }
+
 }
